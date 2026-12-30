@@ -77,11 +77,11 @@ python -B build.py
 python -B check_pdf.py
 ~~~
 
-See [build details](BUILD.md) for the pinned upstream style, its checksum and the optional figure build. The [previous Typst source](paper.typ) is preserved for existing links. Use the [v1.0.1 tree](https://github.com/Myles-Li/bounded-training-targets/tree/v1.0.1) for that source's matching PDF, plot and build procedure.
+See [build details](BUILD.md) for the pinned upstream style, its checksum and the optional figure build. The [previous Typst source](paper.typ) is preserved for existing links. Use the [v1.0.1 tree](https://github.com/Myles-AI-Research/bounded-training-targets/tree/v1.0.1) for that source's matching PDF, plot and build procedure.
 
 ## Attribution and licenses
 
-Version 1.0.2, December 2026. The project involved substantial AI assistance in derivations, implementation, checks and writing. Cite *How much can a training target reveal about a hidden permutation?*, version 1.0.2, [original repository](https://github.com/Myles-Li/bounded-training-targets). Retain applicable notices and describe changes. The manuscript omits an author line.
+Version 1.0.2, December 2026. The project involved substantial AI assistance in derivations, implementation, checks and writing. Cite *How much can a training target reveal about a hidden permutation?*, version 1.0.2, [original repository](https://github.com/Myles-AI-Research/bounded-training-targets). Retain applicable notices and describe changes. The manuscript omits an author line.
 
 * Original Python, Lean and shell sources, executable examples, lakefile.toml, lean-toolchain and Git configuration files in the repository root use the [MIT License](LICENSE). Retain its notice.
 * Original article, LaTeX and Typst manuscripts, figure, documentation, descriptive text and the original synthetic records and reports where rights apply use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Factual measurements carry no additional restrictions imposed by this project.
