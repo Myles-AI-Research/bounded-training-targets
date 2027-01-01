@@ -1,5 +1,7 @@
 # Bounded training targets for hidden permutations
 
+[简体中文](README.zh.md)
+
 [Read the paper](paper.pdf) · [Lean coverage](FORMAL.md) · [Reproduce the results](#reproduce-from-this-directory) · [License terms](#attribution-and-licenses)
 
 A program reorders rows before the new data arrive. Can a training label that describes how the input and output are related teach the rule better than predicting the output? This project separates **how many bits the predictor receives**, **how much input the encoder reads**, and **what a trained network can actually do**.
